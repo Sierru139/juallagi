@@ -1,0 +1,68 @@
+.kartu {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--kertas);
+  border: 1px solid var(--garis-gelap);
+  border-radius: var(--sudut);
+  overflow: hidden;
+  height: 100%;
+}
+
+.kartu:hover {
+  border-color: var(--hijau-utama);
+}
+
+.areaFoto {
+  position: relative;
+}
+
+.labelTerjual {
+  position: absolute;
+  top: 0.45rem;
+  left: 0.45rem;
+  background-color: var(--merah-status);
+  color: #ffffff;
+  font-family: var(--font-judul), system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--sudut);
+  letter-spacing: 0.04em;
+}
+
+.isi {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.65rem;
+  flex: 1;
+}
+
+.barisHarga {
+  margin-top: -0.25rem;
+  margin-bottom: 0.1rem;
+}
+
+.judul {
+  font-family: var(--font-judul), system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--teks);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: auto;
+  padding-top: 0.25rem;
+}
+
+.areaTeks {
+  font-size: 0.82rem;
+  color: var(--teks-redup);
+  margin: 0;
+}

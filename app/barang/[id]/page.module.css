@@ -1,0 +1,51 @@
+.gridDetail {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 820px) {
+  .gridDetail {
+    grid-template-columns: 1.05fr 1fr;
+    align-items: start;
+  }
+}
+
+.judul {
+  font-size: 1.9rem;
+  margin-bottom: 0.45rem;
+}
+
+.metaBaris {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.65rem 0 1rem 0;
+}
+
+.deskripsi {
+  white-space: pre-wrap;
+  margin: 0.5rem 0 0 0;
+}
+
+.tombolAksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.daftarPolos {
+  margin: 0.4rem 0 0 0;
+  padding-left: 1.2rem;
+}
+
+.daftarPolos li {
+  margin-bottom: 0.25rem;
+}
+
+.kartuKecil {
+  border-top: 1px solid var(--garis);
+  padding-top: 0.6rem;
+  margin-top: 0.6rem;
+}

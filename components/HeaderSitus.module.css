@@ -1,0 +1,65 @@
+.header {
+  background-color: var(--kertas);
+  border-bottom: 2px solid var(--teks);
+}
+
+.isi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+}
+
+.merek {
+  font-family: var(--font-judul), system-ui, sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--hijau-utama);
+}
+
+.penandaProto {
+  display: inline-block;
+  margin-left: 0.45rem;
+  font-family: var(--font-isi), system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--teks);
+  border-radius: var(--sudut);
+  background-color: var(--kuning-harga);
+  color: var(--teks);
+  vertical-align: middle;
+}
+
+.navigasi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.tautan:hover {
+  color: var(--hijau-utama);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.tautanUnggah {
+  padding: 0.32rem 0.65rem;
+  background-color: var(--hijau-utama);
+  color: #ffffff;
+  border-radius: var(--sudut);
+  border: 1px solid var(--hijau-utama);
+}
+
+.tautanUnggah:hover {
+  background-color: var(--hijau-utama-gelap);
+  color: #ffffff;
+  text-decoration: none;
+}

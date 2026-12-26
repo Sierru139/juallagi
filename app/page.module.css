@@ -1,0 +1,104 @@
+.barAtas {
+  background-color: var(--kertas);
+  border: 1px solid var(--garis-gelap);
+  border-radius: var(--sudut);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.judulUtama {
+  font-size: 2rem;
+  color: var(--hijau-utama);
+  margin-bottom: 0.25rem;
+}
+
+.slogan {
+  margin: 0 0 0.85rem 0;
+  color: var(--teks-redup);
+  font-size: 1.02rem;
+}
+
+.formCari {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.inputCari {
+  flex: 1 1 220px;
+}
+
+.barisKategori {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.pilKategori {
+  display: inline-block;
+  padding: 0.28rem 0.65rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border: 1px solid var(--garis-gelap);
+  border-radius: var(--sudut);
+  background-color: var(--latar-mading);
+  color: var(--teks);
+}
+
+.pilKategori:hover {
+  border-color: var(--hijau-utama);
+  background-color: var(--hijau-latar);
+  color: var(--hijau-utama);
+}
+
+.barisKepalaBagian {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid var(--teks);
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.3rem;
+}
+
+.judulBagianTanpaGaris {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.tautanLihatSemua {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--hijau-utama);
+}
+
+.tautanLihatSemua:hover {
+  text-decoration: underline;
+}
+
+.gridBawah {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+@media (min-width: 820px) {
+  .gridBawah {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.daftarLangkah {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.daftarLangkah li {
+  line-height: 1.45;
+}

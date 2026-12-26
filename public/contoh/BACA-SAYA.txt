@@ -1,0 +1,2 @@
+# Letakkan 24 foto contoh barang di folder ini (public/contoh/)
+# Lihat daftar nama berkas lengkap di README.md atau supabase/seed.sql.
