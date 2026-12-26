@@ -11,7 +11,6 @@ export default async function HeaderSitus() {
       <div className={`wadah ${styles.isi}`}>
         <Link href="/" className={styles.merek}>
           {NAMA_MEREK}
-          <span className={styles.penandaProto}>Prototipe</span>
         </Link>
 
         <nav aria-label="Navigasi utama" className={styles.navigasi}>

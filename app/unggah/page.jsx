@@ -17,10 +17,10 @@ export default async function HalamanUnggah() {
       {!sesi ? (
         <div className="panel-kertas">
           <p style={{ marginTop: 0 }}>
-            Untuk memasang barang, Anda perlu masuk menggunakan akun simulasi terlebih dahulu.
+            Untuk memasang barang, Anda perlu masuk menggunakan akun mahasiswa terlebih dahulu.
           </p>
           <Link href="/masuk" className="tombol tombol-utama">
-            Masuk ke Akun Simulasi
+            Masuk Akun
           </Link>
         </div>
       ) : (

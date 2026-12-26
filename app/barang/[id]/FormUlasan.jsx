@@ -19,7 +19,7 @@ export default function FormUlasan({ barangId, sudahMasuk, apakahPemilik }) {
       <div className="pesan-info">
         Barang ini sudah berstatus Terjual.{" "}
         <Link href="/masuk" style={{ color: "var(--hijau-utama)", fontWeight: 700 }}>
-          Masuk sebagai pembeli (simulasi)
+          Masuk sebagai pembeli
         </Link>{" "}
         untuk memberi rating 1–5 dan ulasan singkat.
       </div>
@@ -55,7 +55,7 @@ export default function FormUlasan({ barangId, sudahMasuk, apakahPemilik }) {
 
   return (
     <form onSubmit={kirimUlasan} className="panel-kertas" style={{ marginTop: "0.75rem" }}>
-      <h3 style={{ marginBottom: "0.5rem" }}>Beri Ulasan Penjual (Pembeli Simulasi)</h3>
+      <h3 style={{ marginBottom: "0.5rem" }}>Beri Ulasan Penjual</h3>
 
       <div className="bidang-form">
         <label htmlFor="ul-rating">Rating (1 sampai 5)</label>

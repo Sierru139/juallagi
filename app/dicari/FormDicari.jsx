@@ -20,10 +20,10 @@ export default function FormDicari({ sudahMasuk }) {
     return (
       <div className="panel-kertas">
         <p style={{ marginTop: 0 }}>
-          Masuk ke akun simulasi untuk menempelkan barang yang sedang Anda cari.
+          Masuk ke akun mahasiswa untuk menempelkan barang yang sedang Anda cari.
         </p>
         <Link href="/masuk" className="tombol tombol-utama">
-          Masuk Akun Simulasi
+          Masuk Akun
         </Link>
       </div>
     );

@@ -12,13 +12,11 @@ export default async function HalamanMasuk() {
 
   return (
     <div style={{ maxWidth: "560px" }}>
-      <h1 className="judul-bagian">Masuk Akun Simulasi</h1>
+      <h1 className="judul-bagian">Masuk Akun Mahasiswa</h1>
 
       <div className="pesan-info">
-        <strong>Catatan Penting:</strong> Ini adalah <strong>akun simulasi tanpa kata sandi</strong>{" "}
-        khusus untuk validasi prototipe tugas kuliah. Kami tidak meminta maupun menyimpan kata sandi
-        apa pun, dan tidak mengirim email verifikasi sungguhan. Sesi disimpan dalam cookie{" "}
-        <code>httpOnly</code> yang ditandatangani server.
+        Masuk menggunakan nama dan email kampus Anda tanpa kata sandi. Sesi disimpan secara aman
+        dalam cookie <code>httpOnly</code> yang ditandatangani server.
       </div>
 
       <FormMasukSimulasi />

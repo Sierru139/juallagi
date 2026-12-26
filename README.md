@@ -1,10 +1,9 @@
-# JualLagi — Prototipe Website Jual-Beli & Tukar Barang Bekas Mahasiswa
+# JualLagi — Website Jual-Beli & Tukar Barang Bekas Mahasiswa
 
-Prototipe website untuk tugas akhir **Manajemen Proyek (Project Venture Challenge, tema Student Startup)**.
-**Slogan:** [ISI SLOGAN]
-**Masalah yang dijawab (R1–R10):** [ISI tiga masalah teratas dari wawancara R1 sampai R10]
+Platform jual-beli dan tukar barang bekas khusus mahasiswa berbasis Next.js (App Router) dan Supabase.
+**Slogan:** Jual-beli dan tukar barang bekas sesama mahasiswa.
 
-> Website ini adalah **prototipe validasi ide**, bukan produk produksi. Semua data disimpan di server Supabase dan akun bersifat **simulasi tanpa kata sandi**.
+> Catatan teknis: data disimpan di server Supabase (Postgres dan Storage) dengan RLS aktif tanpa akses publik. Saat ini login menggunakan nama dan email kampus tanpa kata sandi (cookie `httpOnly` bertanda tangan HMAC-SHA256).
 
 ## Pustaka yang Digunakan (Minimal)
 

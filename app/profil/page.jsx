@@ -74,7 +74,7 @@ export default async function HalamanProfil() {
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
               {sesi.terverifikasi_simulasi ? (
-                <span className="lencana lencana-hijau">terverifikasi (simulasi)</span>
+                <span className="lencana lencana-hijau">email .ac.id</span>
               ) : (
                 <span className="lencana">belum .ac.id</span>
               )}
@@ -160,7 +160,7 @@ export default async function HalamanProfil() {
         {ulasanDiterima.length === 0 ? (
           <div className="pesan-kosong">
             Belum ada ulasan masuk. Ulasan muncul setelah barang ditandai Terjual dan diulas
-            pembeli simulasi.
+            pembeli.
           </div>
         ) : (
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>

@@ -28,7 +28,7 @@ export default async function HalamanBeranda() {
       <section className={styles.barAtas} aria-label="Pencarian dan kategori">
         <h1 className={styles.judulUtama}>{NAMA_MEREK}</h1>
         <p className={styles.slogan}>
-          {SLOGAN} — Jual buku semester lalu, perabot kos, atau tukar alat praktikum sesama mahasiswa.
+          {SLOGAN}
         </p>
 
         <form action="/katalog" method="GET" className={styles.formCari}>
@@ -99,7 +99,7 @@ export default async function HalamanBeranda() {
             </li>
             <li>
               <strong>Ketemuan di titik aman kampus.</strong> Cek barang secara langsung di lobi
-              perpustakaan atau area ramai, lalu tandai terjual dan beri ulasan simulasi.
+              perpustakaan atau area ramai, lalu tandai terjual dan beri ulasan.
             </li>
           </ol>
           <p className="teks-redup" style={{ marginTop: "0.9rem", marginBottom: 0 }}>
@@ -113,7 +113,7 @@ export default async function HalamanBeranda() {
         <div id="daftar-tunggu">
           <h2 className="judul-bagian">Daftar Tunggu Validasi</h2>
           <p className="teks-redup" style={{ marginTop: 0 }}>
-            Daftarkan email kampus Anda untuk ikut uji coba dan validasi prototipe JualLagi.
+            Daftarkan email kampus Anda untuk mendapatkan info pembaruan JualLagi.
           </p>
           <FormDaftarTunggu />
         </div>

@@ -31,7 +31,7 @@ export async function POST(request) {
 
     if (error || !pengguna) {
       return NextResponse.json(
-        { pesan: "Gagal menyimpan akun simulasi di server." },
+        { pesan: "Gagal menyimpan akun di server." },
         { status: 500 }
       );
     }
@@ -39,7 +39,7 @@ export async function POST(request) {
     await tetapkanCookieSesi(pengguna);
 
     return NextResponse.json({
-      pesan: "Berhasil masuk ke akun simulasi.",
+      pesan: "Berhasil masuk.",
       pengguna,
     });
   } catch (err) {

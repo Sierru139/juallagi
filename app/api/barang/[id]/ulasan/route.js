@@ -8,7 +8,7 @@ export async function POST(request, { params }) {
     const sesi = await ambilSesiPengguna();
     if (!sesi) {
       return NextResponse.json(
-        { pesan: "Silakan masuk ke akun simulasi untuk memberi ulasan." },
+        { pesan: "Silakan masuk terlebih dahulu untuk memberi ulasan." },
         { status: 401 }
       );
     }
@@ -64,7 +64,7 @@ export async function POST(request, { params }) {
       return NextResponse.json({ pesan: "Gagal menyimpan ulasan." }, { status: 500 });
     }
 
-    return NextResponse.json({ pesan: "Ulasan simulasi berhasil disimpan.", ulasan }, { status: 201 });
+    return NextResponse.json({ pesan: "Ulasan berhasil disimpan.", ulasan }, { status: 201 });
   } catch (err) {
     return NextResponse.json(
       { pesan: err.message || "Terjadi kesalahan saat menyimpan ulasan." },

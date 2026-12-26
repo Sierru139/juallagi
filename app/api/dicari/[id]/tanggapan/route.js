@@ -8,7 +8,7 @@ export async function POST(request, { params }) {
     const sesi = await ambilSesiPengguna();
     if (!sesi) {
       return NextResponse.json(
-        { pesan: "Silakan masuk ke akun simulasi untuk menanggapi." },
+        { pesan: "Silakan masuk terlebih dahulu untuk menanggapi." },
         { status: 401 }
       );
     }

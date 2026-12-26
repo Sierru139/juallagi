@@ -63,7 +63,7 @@ export default function FormTanggapanDicari({ permintaanId, sudahMasuk }) {
           {!sudahMasuk ? (
             <p style={{ margin: 0 }}>
               <Link href="/masuk" style={{ color: "var(--hijau-utama)", fontWeight: 700 }}>
-                Masuk ke akun simulasi
+                Masuk ke akun Anda
               </Link>{" "}
               untuk menanggapi permintaan ini.
             </p>

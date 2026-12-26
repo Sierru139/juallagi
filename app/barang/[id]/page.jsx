@@ -126,7 +126,7 @@ export default async function HalamanDetailBarang({ params }) {
           <p style={{ margin: "0 0 0.35rem 0", fontSize: "1.1rem" }}>
             <strong>{barang.penjual?.nama || "Mahasiswa"}</strong>{" "}
             {barang.penjual?.terverifikasi_simulasi && (
-              <span className="lencana lencana-hijau">terverifikasi (simulasi)</span>
+              <span className="lencana lencana-hijau">email .ac.id</span>
             )}
           </p>
           <p style={{ margin: "0 0 0.65rem 0" }} className="teks-redup">
@@ -170,7 +170,7 @@ export default async function HalamanDetailBarang({ params }) {
               <p style={{ margin: "0 0 0.2rem 0" }}>
                 <strong>{tawaran.penawar?.nama || "Mahasiswa"}</strong>{" "}
                 {tawaran.penawar?.terverifikasi_simulasi && (
-                  <span className="lencana lencana-hijau">terverifikasi (simulasi)</span>
+                  <span className="lencana lencana-hijau">email .ac.id</span>
                 )}{" "}
                 menawarkan: <strong>{tawaran.barang_ditawarkan}</strong>
               </p>

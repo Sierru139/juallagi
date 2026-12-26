@@ -106,7 +106,7 @@ export default async function HalamanDicari() {
                   <p className="teks-redup" style={{ fontSize: "0.84rem", margin: 0 }}>
                     Oleh <strong>{item.pengguna?.nama || "Mahasiswa"}</strong>{" "}
                     {item.pengguna?.terverifikasi_simulasi && (
-                      <span className="lencana lencana-hijau">terverifikasi (simulasi)</span>
+                      <span className="lencana lencana-hijau">email .ac.id</span>
                     )}{" "}
                     · {formatTanggal(item.dibuat_pada)}
                   </p>

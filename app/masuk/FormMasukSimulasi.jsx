@@ -28,7 +28,7 @@ export default function FormMasukSimulasi() {
       });
       const hasil = await respons.json();
       if (!respons.ok) {
-        setPesanError(hasil.pesan || "Gagal masuk ke akun simulasi.");
+        setPesanError(hasil.pesan || "Gagal masuk ke akun.");
         return;
       }
 
@@ -71,7 +71,7 @@ export default function FormMasukSimulasi() {
         />
         <span className="petunjuk">
           Email berakhiran <strong>.ac.id</strong> otomatis mendapat penanda{" "}
-          <strong>terverifikasi (simulasi)</strong> tanpa pengiriman email sungguhan.
+          <strong>email .ac.id</strong>.
         </span>
       </div>
 
@@ -94,7 +94,7 @@ export default function FormMasukSimulasi() {
       )}
 
       <button type="submit" className="tombol tombol-utama" disabled={sedangMengirim}>
-        {sedangMengirim ? "Memproses..." : "Masuk Simulasi"}
+        {sedangMengirim ? "Memproses..." : "Masuk"}
       </button>
     </form>
   );

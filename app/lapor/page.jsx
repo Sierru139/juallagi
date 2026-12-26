@@ -10,7 +10,7 @@ export default async function HalamanLapor({ searchParams }) {
     <div style={{ maxWidth: "620px" }}>
       <h1 className="judul-bagian">Lapor Barang atau Pengguna</h1>
       <p className="teks-redup" style={{ marginTop: 0 }}>
-        Laporan Anda akan masuk ke daftar moderasi di halaman admin prototipe untuk ditinjau tim.
+        Laporan Anda akan masuk ke daftar moderasi di halaman admin untuk ditinjau tim.
       </p>
 
       <FormLapor

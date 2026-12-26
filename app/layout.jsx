@@ -17,8 +17,8 @@ const fontIsi = Atkinson_Hyperlegible({
 });
 
 export const metadata = {
-  title: `${NAMA_MEREK} — Jual-Beli dan Tukar Barang Bekas Mahasiswa (Prototipe)`,
-  description: `Prototipe platform jual-beli dan tukar barang bekas khusus mahasiswa. ${SLOGAN}`,
+  title: `${NAMA_MEREK} — Jual-Beli dan Tukar Barang Bekas Mahasiswa`,
+  description: `Platform jual-beli dan tukar barang bekas khusus mahasiswa. ${SLOGAN}`,
 };
 
 export default function RootLayout({ children }) {

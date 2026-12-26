@@ -14,25 +14,20 @@ export default function HalamanTentang() {
           <strong>Slogan:</strong> {SLOGAN}
         </p>
         <p>
-          <strong>{NAMA_MEREK}</strong> adalah <strong>prototipe website</strong> untuk tugas akhir
-          Manajemen Proyek (Project Venture Challenge, tema Student Startup) oleh mahasiswa Sistem
-          Informasi ([ISI nama tim dan kampus]). Website ini dibuat untuk validasi ide dan bukan
-          produk produksi.
-        </p>
-        <p style={{ marginBottom: 0 }}>
-          <strong>Masalah utama yang dijawab (dari wawancara R1–R10):</strong>{" "}
-          [ISI tiga masalah teratas dari wawancara R1 sampai R10].
+          <strong>{NAMA_MEREK}</strong> adalah platform jual-beli dan tukar barang bekas khusus
+          mahasiswa yang membantu buku kuliah, alat praktikum, dan perabot kos kembali terpakai di
+          lingkungan kampus.
         </p>
       </section>
 
       <section className="panel-kertas">
         <h2 className="judul-bagian">Cara Kerja</h2>
         <ol style={{ margin: 0, paddingLeft: "1.25rem", lineHeight: 1.6 }}>
-          <li>Masuk menggunakan akun simulasi tanpa kata sandi dengan nama dan email kampus.</li>
+          <li>Masuk menggunakan nama dan email kampus Anda.</li>
           <li>Pasang barang bekas yang ingin dijual atau ditukar lengkap dengan foto dan kondisi jujur.</li>
           <li>Cari barang lewat katalog, filter mata kuliah/area, atau papan &quot;Dicari&quot;.</li>
           <li>Hubungi penjual lewat tombol WhatsApp atau ajukan tawar tukar barang.</li>
-          <li>Lakukan pertemuan langsung di titik aman kampus, lalu tandai terjual dan beri ulasan simulasi.</li>
+          <li>Lakukan pertemuan langsung di titik aman kampus, lalu tandai terjual dan beri ulasan.</li>
         </ol>
       </section>
 
@@ -66,12 +61,12 @@ export default function HalamanTentang() {
       <section className="panel-kertas">
         <h2 className="judul-bagian">Catatan Privasi &amp; Data</h2>
         <p style={{ marginTop: 0 }}>
-          Prototipe ini menyimpan data yang Anda kirimkan (daftar tunggu, data barang, foto barang,
+          Platform ini menyimpan data yang Anda kirimkan (daftar tunggu, data barang, foto barang,
           tawaran tukar, papan Dicari, ulasan, dan laporan) di <strong>server database</strong>{" "}
           (Supabase Postgres dan Storage).
         </p>
         <ul style={{ margin: 0, paddingLeft: "1.25rem", lineHeight: 1.6 }}>
-          <li>Akun bersifat simulasi dan <strong>tidak menyimpan kata sandi</strong> apa pun.</li>
+          <li>Masuk dilakukan menggunakan nama dan email kampus tanpa menyimpan kata sandi.</li>
           <li>Data pribadi yang diminta seminimal mungkin: nama, email kampus, dan WhatsApp opsional.</li>
           <li>Website ini tidak memasang pelacak pihak ketiga maupun analitik.</li>
           <li>Semua akses database dilakukan lewat server dengan Row Level Security (RLS) aktif.</li>

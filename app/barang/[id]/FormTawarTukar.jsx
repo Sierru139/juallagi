@@ -69,7 +69,7 @@ export default function FormTawarTukar({ barangId, sudahMasuk, apakahPemilik, te
             <p style={{ margin: 0 }}>
               Silakan{" "}
               <Link href="/masuk" style={{ color: "var(--hijau-utama)", fontWeight: 700 }}>
-                masuk ke akun simulasi
+                masuk ke akun Anda
               </Link>{" "}
               terlebih dahulu untuk mengajukan tawar tukar.
             </p>
