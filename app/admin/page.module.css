@@ -1,0 +1,182 @@
+.kepala {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 2px solid var(--teks);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.judulHalaman {
+  font-size: 1.7rem;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.navTab {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.15rem;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: 1px solid var(--garis-gelap);
+  border-radius: var(--sudut);
+  background-color: var(--kertas);
+  color: var(--teks);
+}
+
+.tab:hover {
+  border-color: var(--hijau-utama);
+  background-color: var(--hijau-latar);
+}
+
+.tabAktif {
+  background-color: var(--hijau-utama);
+  border-color: var(--hijau-utama);
+  color: #ffffff;
+}
+
+.tabAktif:hover {
+  background-color: var(--hijau-utama-gelap);
+  color: #ffffff;
+}
+
+.gridStatistik {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 780px) {
+  .gridStatistik {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.kartuStatistik {
+  background-color: var(--kertas);
+  border: 1px solid var(--garis-gelap);
+  border-left: 4px solid var(--hijau-utama);
+  border-radius: var(--sudut);
+  padding: 0.85rem 1rem;
+}
+
+.kartuStatistikMerah {
+  border-left-color: var(--merah-status);
+}
+
+.labelStat {
+  font-size: 0.85rem;
+  color: var(--teks-redup);
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.angkaStat {
+  font-family: var(--font-judul), system-ui, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.subStat {
+  font-size: 0.82rem;
+  color: var(--teks-redup);
+  margin: 0.2rem 0 0 0;
+}
+
+.barFilter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.inputFilter {
+  flex: 1 1 220px;
+}
+
+.bungkusTabel {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--kertas);
+  border: 1px solid var(--garis-gelap);
+  border-radius: var(--sudut);
+}
+
+.tabel {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.tabel th,
+.tabel td {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--garis);
+  vertical-align: top;
+}
+
+.tabel th {
+  background-color: var(--latar-mading);
+  font-family: var(--font-judul), system-ui, sans-serif;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  border-bottom: 2px solid var(--teks);
+  white-space: nowrap;
+}
+
+.tabel tr:last-child td {
+  border-bottom: none;
+}
+
+.barisAksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.tombolKecil {
+  padding: 0.28rem 0.55rem;
+  font-size: 0.82rem;
+}
+
+.daftarKartu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.barisAtasKartu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.35rem;
+}
+
+.tautanHijau {
+  color: var(--hijau-utama);
+  font-weight: 700;
+}
+
+.tautanHijau:hover {
+  text-decoration: underline;
+}
